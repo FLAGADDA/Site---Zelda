@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>ZELDA - Personnages</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>    
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page">
+
+    <div class="banniere">
+      <IMG src="images/ZELDA-removebg-preview.png" alt="Logo Zelda" class="logo"style="width: 400px; height: auto;">
+    </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="personnages.html" class="actif">Personnage</a>
+      <a href="jeux.html">Liste des jeux</a>
+      <a href="gameplay.html">Gameplay</a>
+      <button id="bouton-mode" type="button">Dark Mode</button>
+    </nav>
+
+    <!-- ===== TITRE DE LA SECTION ===== -->
+    <div class="onglets" role="tablist">
+      <button class="onglet actif" role="tab" aria-selected="true" data-cible="principaux" type="button">Personnages principaux</button>
+      <button class="onglet" role="tab" aria-selected="false" data-cible="secondaires" type="button">Personnages secondaires</button>
+    </div>
+
+    <!-- ===== PANNEAU DES PERSONNAGES PRINCIPAUX ===== -->
+    <div id="principaux" class="panneau actif" role="tabpanel">
+      <div class="titre-section">Personnages principaux</div>
+      <div class="grille-perso">
+        <div class="carte-perso">
+          <img src="images/LINK.jpg" alt="Link">
+          <div class="description">
+            <h3>LINK :</h3>
+            <p>Héros de la série, courageux et déterminé à sauver Hyrule et la princesse Zelda des forces du mal. Il est le porteur de la Triforce du Courage.</p>
+            <p>Il est souvent représenté avec une tunique verte, un bouclier et une épée légendaire.</p>
+          </div>
+        </div>
+        <div class="carte-perso">
+          <img src="images/ZELDA.jpg" alt="Zelda">
+          <div class="description">
+            <h3>ZELDA :</h3>
+            <p>Princesse d'Hyrule, sage et dotée de pouvoirs magiques. Elle joue un rôle crucial dans la protection du royaume et dans la lutte contre Ganon.</p>
+            <p>Elle est souvent représentée avec une robe royale et des symboles liés à la Triforce.</p>
+          </div>
+        </div>
+        <div class="carte-perso">
+          <img src="images/GANON.jpg" alt="Ganon">
+          <div class="description">
+            <h3>GANON :</h3>
+            <p>Antagoniste principal, le grand méchant de la série. Il cherche à capturer la Triforce pour obtenir un pouvoir absolu.</p>
+            <p>Il est souvent représenté avec une apparence imposante et des traits de bête.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PANNEAU DES PERSONNAGES SECONDAIRES ===== -->
+  <div id="secondaires" class="panneau" role="tabpanel">
+    <div class="titre-section">Personnages secondaires</div>
+    <div class="grille-perso2">
+      <div class="carte-perso2">
+        <img src="images/Midona.png" alt="Midona">
+        <p>Midona</p>
+      </div>
+      <div class="carte-perso2">
+        <img src="images/Skull_Kid.png" alt="Skull Kid">
+        <p>Skull Kid</p>
+      </div>
+      <div class="carte-perso2">
+        <img src="images/Ghirahim.png" alt="Ghirahim">
+        <p>Ghirahim</p>
+      </div>
+      <div class="carte-perso2">
+        <img src="images/Sheik.png" alt="Sheik">
+        <p>Sheik</p>
+      </div>
+      <div class="carte-perso2">
+        <img src="images/Xanto.png" alt="Xanto">
+        <p>Xanto</p>
+      </div>
+      <div class="carte-perso2">
+        <img src="images/Tingle.png" alt="Tingle">
+        <p>Tingle</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <footer>
+    Page réalisée dans le but d'apprendre — The Legend of Zelda est une licence de Nintendo.
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
